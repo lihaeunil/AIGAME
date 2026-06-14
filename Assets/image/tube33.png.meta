@@ -1,0 +1,8125 @@
+fileFormatVersion: 2
+guid: 6c11ec7ff7f4b408586169369662df12
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2596495797433636916
+    second: tube33_0
+  - first:
+      213: 2135521254079886980
+    second: tube33_1
+  - first:
+      213: -8926258120487275568
+    second: tube33_2
+  - first:
+      213: -2515880103822183794
+    second: tube33_3
+  - first:
+      213: -3651106515525373603
+    second: tube33_4
+  - first:
+      213: 5479654455249541012
+    second: tube33_5
+  - first:
+      213: -4481833260007610594
+    second: tube33_6
+  - first:
+      213: 3253426050833233510
+    second: tube33_7
+  - first:
+      213: 2075628124126170992
+    second: tube33_8
+  - first:
+      213: 5915140051873386029
+    second: tube33_9
+  - first:
+      213: -3662851630429962051
+    second: tube33_10
+  - first:
+      213: -3909347924055067283
+    second: tube33_11
+  - first:
+      213: 3427938459018719944
+    second: tube33_12
+  - first:
+      213: 3622405867196927137
+    second: tube33_13
+  - first:
+      213: -2074004595641249686
+    second: tube33_14
+  - first:
+      213: -5505377052544087844
+    second: tube33_15
+  - first:
+      213: -5623424428511075917
+    second: tube33_16
+  - first:
+      213: 4020708890353660711
+    second: tube33_17
+  - first:
+      213: -4425875852901886311
+    second: tube33_18
+  - first:
+      213: -2019695141381468320
+    second: tube33_19
+  - first:
+      213: 6324233624588542408
+    second: tube33_20
+  - first:
+      213: 8249107259019107631
+    second: tube33_21
+  - first:
+      213: 6258432853987843289
+    second: tube33_22
+  - first:
+      213: 5865053074459617008
+    second: tube33_23
+  - first:
+      213: 2455248616174631617
+    second: tube33_24
+  - first:
+      213: -6526782733175222213
+    second: tube33_25
+  - first:
+      213: -7011891901463947611
+    second: tube33_26
+  - first:
+      213: 3237703217370032035
+    second: tube33_27
+  - first:
+      213: 799462906202591332
+    second: tube33_28
+  - first:
+      213: 1734693293327546365
+    second: tube33_29
+  - first:
+      213: 4956567196494603012
+    second: tube33_30
+  - first:
+      213: 8529276923704451167
+    second: tube33_31
+  - first:
+      213: -1426669254449957179
+    second: tube33_32
+  - first:
+      213: -5158808407449796496
+    second: tube33_33
+  - first:
+      213: 5439666243562323337
+    second: tube33_34
+  - first:
+      213: -5745479858005544563
+    second: tube33_35
+  - first:
+      213: 7305708280668654293
+    second: tube33_36
+  - first:
+      213: -6982265651863663830
+    second: tube33_37
+  - first:
+      213: -2281004596356162974
+    second: tube33_38
+  - first:
+      213: -3025548974897809421
+    second: tube33_39
+  - first:
+      213: 70152058013298013
+    second: tube33_40
+  - first:
+      213: -1123543710984936084
+    second: tube33_41
+  - first:
+      213: -6285139580550778775
+    second: tube33_42
+  - first:
+      213: 4940476257384696416
+    second: tube33_43
+  - first:
+      213: 1410957756086197626
+    second: tube33_44
+  - first:
+      213: -5743978000528638842
+    second: tube33_45
+  - first:
+      213: 5978004039757398406
+    second: tube33_46
+  - first:
+      213: -7425872824404890372
+    second: tube33_47
+  - first:
+      213: -2100375005292604498
+    second: tube33_48
+  - first:
+      213: 7331508771654638601
+    second: tube33_49
+  - first:
+      213: -3194954396901406464
+    second: tube33_50
+  - first:
+      213: -2386261706398698413
+    second: tube33_51
+  - first:
+      213: 2701441488691961758
+    second: tube33_52
+  - first:
+      213: 772735025478282659
+    second: tube33_53
+  - first:
+      213: 3734558775265515405
+    second: tube33_54
+  - first:
+      213: 7357976234452652887
+    second: tube33_55
+  - first:
+      213: 4399371131045152252
+    second: tube33_56
+  - first:
+      213: -5097209639989693413
+    second: tube33_57
+  - first:
+      213: 5051709347484431147
+    second: tube33_58
+  - first:
+      213: 8934023897715023215
+    second: tube33_59
+  - first:
+      213: -794466628980541297
+    second: tube33_60
+  - first:
+      213: 408896544039230254
+    second: tube33_61
+  - first:
+      213: -4865024164404938693
+    second: tube33_62
+  - first:
+      213: -5229012632875487122
+    second: tube33_63
+  - first:
+      213: 3288939642775864147
+    second: tube33_64
+  - first:
+      213: 6871640574926122117
+    second: tube33_65
+  - first:
+      213: -4499262637347034845
+    second: tube33_66
+  - first:
+      213: 8621666914600474678
+    second: tube33_67
+  - first:
+      213: 6841247669939312874
+    second: tube33_68
+  - first:
+      213: -2455192523948344634
+    second: tube33_69
+  - first:
+      213: -9048950704044780219
+    second: tube33_70
+  - first:
+      213: 7206157720776368652
+    second: tube33_71
+  - first:
+      213: 851274117923147858
+    second: tube33_72
+  - first:
+      213: 2289148418266715469
+    second: tube33_73
+  - first:
+      213: 741505802242281057
+    second: tube33_74
+  - first:
+      213: 4099357148820270208
+    second: tube33_75
+  - first:
+      213: 4150398432128410890
+    second: tube33_76
+  - first:
+      213: 7977121474897962151
+    second: tube33_77
+  - first:
+      213: -68221776452379230
+    second: tube33_78
+  - first:
+      213: -5695617427636307405
+    second: tube33_79
+  - first:
+      213: 224497442728051212
+    second: tube33_80
+  - first:
+      213: 321624561867083010
+    second: tube33_81
+  - first:
+      213: -5164646092616468380
+    second: tube33_82
+  - first:
+      213: -925530045908092383
+    second: tube33_83
+  - first:
+      213: -7475094710276722893
+    second: tube33_84
+  - first:
+      213: 6677879403625435624
+    second: tube33_85
+  - first:
+      213: -7634915651496912612
+    second: tube33_86
+  - first:
+      213: 6711649056488768155
+    second: tube33_87
+  - first:
+      213: -1515912572624864596
+    second: tube33_88
+  - first:
+      213: 3152163566262201424
+    second: tube33_89
+  - first:
+      213: -2662910618568425277
+    second: tube33_90
+  - first:
+      213: 3224264427369093203
+    second: tube33_91
+  - first:
+      213: 622172010193205422
+    second: tube33_92
+  - first:
+      213: -251726509355900629
+    second: tube33_93
+  - first:
+      213: 5350325904060440467
+    second: tube33_94
+  - first:
+      213: 7419313214921025282
+    second: tube33_95
+  - first:
+      213: -8757372686736261409
+    second: tube33_96
+  - first:
+      213: -552807847666848108
+    second: tube33_97
+  - first:
+      213: -3433601339459540860
+    second: tube33_98
+  - first:
+      213: -5113115760498188431
+    second: tube33_99
+  - first:
+      213: -956036235146724894
+    second: tube33_100
+  - first:
+      213: 416624409283088597
+    second: tube33_101
+  - first:
+      213: 5354299175409209658
+    second: tube33_102
+  - first:
+      213: 6418893789459048277
+    second: tube33_103
+  - first:
+      213: 8789902272020743860
+    second: tube33_104
+  - first:
+      213: -8403812821895076308
+    second: tube33_105
+  - first:
+      213: 3108145066520426740
+    second: tube33_106
+  - first:
+      213: -2633550392252064716
+    second: tube33_107
+  - first:
+      213: -2557159590842544768
+    second: tube33_108
+  - first:
+      213: 1588488610202213078
+    second: tube33_109
+  - first:
+      213: -3959097290876517726
+    second: tube33_110
+  - first:
+      213: -8051553031948297269
+    second: tube33_111
+  - first:
+      213: 4119918294627054631
+    second: tube33_112
+  - first:
+      213: -4688271209275408758
+    second: tube33_113
+  - first:
+      213: -2945175217084805060
+    second: tube33_114
+  - first:
+      213: -9094471810925977997
+    second: tube33_115
+  - first:
+      213: -122066595000932900
+    second: tube33_116
+  - first:
+      213: 2457518807012602740
+    second: tube33_117
+  - first:
+      213: -958247963339984831
+    second: tube33_118
+  - first:
+      213: 6280693956121264534
+    second: tube33_119
+  - first:
+      213: 2683023067664931414
+    second: tube33_120
+  - first:
+      213: -218280934290521029
+    second: tube33_121
+  - first:
+      213: 3001893915117893189
+    second: tube33_122
+  - first:
+      213: 4099877675292427475
+    second: tube33_123
+  - first:
+      213: -8685089880259393171
+    second: tube33_124
+  - first:
+      213: -7521120606111869512
+    second: tube33_125
+  - first:
+      213: 1412491757010464136
+    second: tube33_126
+  - first:
+      213: 4110509415039378164
+    second: tube33_127
+  - first:
+      213: -8565061949775417349
+    second: tube33_128
+  - first:
+      213: -5842682873942901863
+    second: tube33_129
+  - first:
+      213: -830848228537996442
+    second: tube33_130
+  - first:
+      213: 4729028791346256892
+    second: tube33_131
+  - first:
+      213: -5558290405658323920
+    second: tube33_132
+  - first:
+      213: 4452071543382703011
+    second: tube33_133
+  - first:
+      213: -4818959016468474284
+    second: tube33_134
+  - first:
+      213: 8675177437050484768
+    second: tube33_135
+  - first:
+      213: -3010497100341897866
+    second: tube33_136
+  - first:
+      213: 5925099064388894592
+    second: tube33_137
+  - first:
+      213: 6812099657051818782
+    second: tube33_138
+  - first:
+      213: -8431367955639285496
+    second: tube33_139
+  - first:
+      213: -8734392435559265898
+    second: tube33_140
+  - first:
+      213: 451205514800354518
+    second: tube33_141
+  - first:
+      213: 1488384051397743386
+    second: tube33_142
+  - first:
+      213: 2994605088039863862
+    second: tube33_143
+  - first:
+      213: -3295148744704319761
+    second: tube33_144
+  - first:
+      213: -7967279473477214374
+    second: tube33_145
+  - first:
+      213: 6347199179433048958
+    second: tube33_146
+  - first:
+      213: -7907441897991271008
+    second: tube33_147
+  - first:
+      213: 8569709553542708802
+    second: tube33_148
+  - first:
+      213: -9104462017330548593
+    second: tube33_149
+  - first:
+      213: -4458025034490162221
+    second: tube33_150
+  - first:
+      213: 1058832657377849801
+    second: tube33_151
+  - first:
+      213: -7481875349591396469
+    second: tube33_152
+  - first:
+      213: -3389779500848355214
+    second: tube33_153
+  - first:
+      213: -380792139606072141
+    second: tube33_154
+  - first:
+      213: -1749051618582421542
+    second: tube33_155
+  - first:
+      213: 3133512688495443097
+    second: tube33_156
+  - first:
+      213: -3488024339132447981
+    second: tube33_157
+  - first:
+      213: 6703711436092780579
+    second: tube33_158
+  - first:
+      213: 7075023601921595499
+    second: tube33_159
+  - first:
+      213: -6786238569029628615
+    second: tube33_160
+  - first:
+      213: -3331241674545196998
+    second: tube33_161
+  - first:
+      213: -895745329480177353
+    second: tube33_162
+  - first:
+      213: -6283931766645730643
+    second: tube33_163
+  - first:
+      213: -2383597239097791303
+    second: tube33_164
+  - first:
+      213: -4774341529303316939
+    second: tube33_165
+  - first:
+      213: -9147320641723136735
+    second: tube33_166
+  - first:
+      213: -2837856851082614770
+    second: tube33_167
+  - first:
+      213: 2809038900337706489
+    second: tube33_168
+  - first:
+      213: 8600936401841566387
+    second: tube33_169
+  - first:
+      213: -1876347710948358841
+    second: tube33_170
+  - first:
+      213: 8802962255558112266
+    second: tube33_171
+  - first:
+      213: -5266883518722006006
+    second: tube33_172
+  - first:
+      213: 7369129491086688061
+    second: tube33_173
+  - first:
+      213: 3310445413902037590
+    second: tube33_174
+  - first:
+      213: 1684487720212034773
+    second: tube33_175
+  - first:
+      213: -7084862161261678508
+    second: tube33_176
+  - first:
+      213: -8140548674807074237
+    second: tube33_177
+  - first:
+      213: 276812882294325322
+    second: tube33_178
+  - first:
+      213: 6674512581247044325
+    second: tube33_179
+  - first:
+      213: 8763323805721750568
+    second: tube33_180
+  - first:
+      213: 161618884507523482
+    second: tube33_181
+  - first:
+      213: 8982075214923944428
+    second: tube33_182
+  - first:
+      213: -853872964574346028
+    second: tube33_183
+  - first:
+      213: 5871658182810384056
+    second: tube33_184
+  - first:
+      213: -4780167129342074674
+    second: tube33_185
+  - first:
+      213: 8167111368651583427
+    second: tube33_186
+  - first:
+      213: -7107379729163478944
+    second: tube33_187
+  - first:
+      213: -5300027053257083398
+    second: tube33_188
+  - first:
+      213: 5505694943844867658
+    second: tube33_189
+  - first:
+      213: 6885367121305582462
+    second: tube33_190
+  - first:
+      213: -6412478026748073656
+    second: tube33_191
+  - first:
+      213: 2385081772075437837
+    second: tube33_192
+  - first:
+      213: 4572695491504295312
+    second: tube33_193
+  - first:
+      213: 2591710796973724568
+    second: tube33_194
+  - first:
+      213: -5357965255108311174
+    second: tube33_195
+  - first:
+      213: 1934325462522311724
+    second: tube33_196
+  - first:
+      213: -8979980134045176430
+    second: tube33_197
+  - first:
+      213: 2348976037891358446
+    second: tube33_198
+  - first:
+      213: -2231034919512717057
+    second: tube33_199
+  - first:
+      213: 5788162629973504397
+    second: tube33_200
+  - first:
+      213: -3476334631273843870
+    second: tube33_201
+  - first:
+      213: 1496103036746609254
+    second: tube33_202
+  - first:
+      213: 1663827446253506373
+    second: tube33_203
+  - first:
+      213: 5368463719056471460
+    second: tube33_204
+  - first:
+      213: 8393708301251498837
+    second: tube33_205
+  - first:
+      213: -9009429098154559025
+    second: tube33_206
+  - first:
+      213: -1484585759041172874
+    second: tube33_207
+  - first:
+      213: -2029097766674526675
+    second: tube33_208
+  - first:
+      213: -7977085749433214341
+    second: tube33_209
+  - first:
+      213: 6508203893507369969
+    second: tube33_210
+  - first:
+      213: 3389957636024117067
+    second: tube33_211
+  - first:
+      213: 3911496277775441549
+    second: tube33_212
+  - first:
+      213: 6115595647764966317
+    second: tube33_213
+  - first:
+      213: -2851726418834318586
+    second: tube33_214
+  - first:
+      213: 3778035922078190550
+    second: tube33_215
+  - first:
+      213: 4886320290104430748
+    second: tube33_216
+  - first:
+      213: -3622821330353805334
+    second: tube33_217
+  - first:
+      213: -7887672717355798747
+    second: tube33_218
+  - first:
+      213: -1951846536895413913
+    second: tube33_219
+  - first:
+      213: 7111255232264924964
+    second: tube33_220
+  - first:
+      213: 3601804882681460788
+    second: tube33_221
+  - first:
+      213: 1845999318096130556
+    second: tube33_222
+  - first:
+      213: -7278413236318657857
+    second: tube33_223
+  - first:
+      213: -2644007572388639139
+    second: tube33_224
+  - first:
+      213: 5513394018817279039
+    second: tube33_225
+  - first:
+      213: 944558920514222306
+    second: tube33_226
+  - first:
+      213: 8227448083105237761
+    second: tube33_227
+  - first:
+      213: -7342729034669874571
+    second: tube33_228
+  - first:
+      213: -8415384113897956173
+    second: tube33_229
+  - first:
+      213: -6662776863063777225
+    second: tube33_230
+  - first:
+      213: 5814224989984367667
+    second: tube33_231
+  - first:
+      213: 4963531923958930170
+    second: tube33_232
+  - first:
+      213: 3622599346771093425
+    second: tube33_233
+  - first:
+      213: -6286272144225349928
+    second: tube33_234
+  - first:
+      213: 5491957746480445500
+    second: tube33_235
+  - first:
+      213: -8343300494188001587
+    second: tube33_236
+  - first:
+      213: -2207095344452520636
+    second: tube33_237
+  - first:
+      213: 3156122381782255731
+    second: tube33_238
+  - first:
+      213: 8927060200200592101
+    second: tube33_239
+  - first:
+      213: -618546687788031459
+    second: tube33_240
+  - first:
+      213: 8506432707988187321
+    second: tube33_241
+  - first:
+      213: -9099965297713926572
+    second: tube33_242
+  - first:
+      213: -1635230658387484517
+    second: tube33_243
+  - first:
+      213: -6105753788618045066
+    second: tube33_244
+  - first:
+      213: 7117183802490778111
+    second: tube33_245
+  - first:
+      213: -3091045153578122881
+    second: tube33_246
+  - first:
+      213: 1518670638959402285
+    second: tube33_247
+  - first:
+      213: -8316945893449929029
+    second: tube33_248
+  - first:
+      213: 6072626797990126760
+    second: tube33_249
+  - first:
+      213: 3784408522072693957
+    second: tube33_250
+  - first:
+      213: 8124518086835271244
+    second: tube33_251
+  - first:
+      213: -1573283408581635368
+    second: tube33_252
+  - first:
+      213: 2421053810443563059
+    second: tube33_253
+  - first:
+      213: -8179210302902041792
+    second: tube33_254
+  - first:
+      213: -1208774813102260830
+    second: tube33_255
+  - first:
+      213: -41970742889762440
+    second: tube33_256
+  - first:
+      213: 7264406792102405496
+    second: tube33_257
+  - first:
+      213: 4227822646404441890
+    second: tube33_258
+  - first:
+      213: 3062434994355683717
+    second: tube33_259
+  - first:
+      213: 7947787614383191743
+    second: tube33_260
+  - first:
+      213: -4920434512721391513
+    second: tube33_261
+  - first:
+      213: -7605986471398463352
+    second: tube33_262
+  - first:
+      213: 295057529242205327
+    second: tube33_263
+  - first:
+      213: 6213367762602282421
+    second: tube33_264
+  - first:
+      213: -2300432964217632305
+    second: tube33_265
+  - first:
+      213: -7297381792421915401
+    second: tube33_266
+  - first:
+      213: -2127350551691087778
+    second: tube33_267
+  - first:
+      213: 2303247469556301636
+    second: tube33_268
+  - first:
+      213: 5708716507649036053
+    second: tube33_269
+  - first:
+      213: 5550328976430808929
+    second: tube33_270
+  - first:
+      213: -3331683006538334633
+    second: tube33_271
+  - first:
+      213: -2878465826870257628
+    second: tube33_272
+  - first:
+      213: -743380437905348026
+    second: tube33_273
+  - first:
+      213: -3767546222462916631
+    second: tube33_274
+  - first:
+      213: -3526564354133946639
+    second: tube33_275
+  - first:
+      213: -478555643234749178
+    second: tube33_276
+  - first:
+      213: 136660817790916668
+    second: tube33_277
+  - first:
+      213: 6270131804649281955
+    second: tube33_278
+  - first:
+      213: 2518293565010548118
+    second: tube33_279
+  - first:
+      213: -5679718386142703389
+    second: tube33_280
+  - first:
+      213: 5299266213006077942
+    second: tube33_281
+  - first:
+      213: 866005202707009872
+    second: tube33_282
+  - first:
+      213: 8765261495642752585
+    second: tube33_283
+  - first:
+      213: -8854550453267774600
+    second: tube33_284
+  - first:
+      213: 7339291863260741872
+    second: tube33_285
+  - first:
+      213: 2287527988701225079
+    second: tube33_286
+  - first:
+      213: -8166972396825217239
+    second: tube33_287
+  - first:
+      213: -9081493549391119925
+    second: tube33_288
+  - first:
+      213: 7465744266331631002
+    second: tube33_289
+  - first:
+      213: -6234304286291700991
+    second: tube33_290
+  - first:
+      213: -1575006001139683372
+    second: tube33_291
+  - first:
+      213: -2801786764020716143
+    second: tube33_292
+  - first:
+      213: 5907258176510901348
+    second: tube33_293
+  - first:
+      213: -1050944519247351784
+    second: tube33_294
+  - first:
+      213: 1563554001662462565
+    second: tube33_295
+  - first:
+      213: 5200814088483819434
+    second: tube33_296
+  - first:
+      213: -4873947410028848196
+    second: tube33_297
+  - first:
+      213: -3715064793384045677
+    second: tube33_298
+  - first:
+      213: 9176123733130110179
+    second: tube33_299
+  - first:
+      213: 5825960943803217181
+    second: tube33_300
+  - first:
+      213: 9195669248646049855
+    second: tube33_301
+  - first:
+      213: 7887285312564522257
+    second: tube33_302
+  - first:
+      213: -5395529454381349428
+    second: tube33_303
+  - first:
+      213: 3174964246262956379
+    second: tube33_304
+  - first:
+      213: 6206006893978450732
+    second: tube33_305
+  - first:
+      213: -8104525285545508059
+    second: tube33_306
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tube33_0
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 782
+        width: 80
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc76c2d34d467fbd0800000000000000
+      internalID: -2596495797433636916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_1
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 785
+        width: 69
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4867abf1445e2ad10800000000000000
+      internalID: 2135521254079886980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_2
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1028
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3f8e2688f8f1480800000000000000
+      internalID: -8926258120487275568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_3
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1034
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82b432106cc51dd0800000000000000
+      internalID: -2515880103822183794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_4
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1033
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51fef0f7f9a45dc0800000000000000
+      internalID: -3651106515525373603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_5
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 1015
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4971901d1b4ab0c40800000000000000
+      internalID: 5479654455249541012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_6
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1044
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1727b255645dc1c0800000000000000
+      internalID: -4481833260007610594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_7
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 3
+        width: 851
+        height: 785
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666baee71cd762d20800000000000000
+      internalID: 3253426050833233510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_8
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 927
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fc95028cc1ecc10800000000000000
+      internalID: 2075628124126170992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_9
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 894
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e4994998cc61250800000000000000
+      internalID: 5915140051873386029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_10
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 783
+        width: 64
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0034749dfea2dc0800000000000000
+      internalID: -3662851630429962051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_11
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 888
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65794396c43fb9c0800000000000000
+      internalID: -3909347924055067283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_12
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 885
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2f5b1dddb729f20800000000000000
+      internalID: 3427938459018719944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_13
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 857
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac4092a1fe554230800000000000000
+      internalID: 3622405867196927137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_14
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 897
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60964e0fc7a733e0800000000000000
+      internalID: -2074004595641249686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_15
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 826
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8c58c4db8f893b0800000000000000
+      internalID: -5505377052544087844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_16
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 945
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1e755c64595f1b0800000000000000
+      internalID: -5623424428511075917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_17
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 899
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723f8c2ee6d6cc730800000000000000
+      internalID: 4020708890353660711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_18
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 917
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996ddcf6c512492c0800000000000000
+      internalID: -4425875852901886311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_19
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 798
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f006f38f998f3e0800000000000000
+      internalID: -2019695141381468320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_20
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 838
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c16e2e69f034c750800000000000000
+      internalID: 6324233624588542408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_21
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 934
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d1eefa857ba7270800000000000000
+      internalID: 8249107259019107631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_22
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 898
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc5498a58b6ad650800000000000000
+      internalID: 6258432853987843289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_23
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 858
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f66af362bad46150800000000000000
+      internalID: 5865053074459617008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_24
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 888
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cabb52ab9bc21220800000000000000
+      internalID: 2455248616174631617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_25
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 839
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3010fe3fa53c65a0800000000000000
+      internalID: -6526782733175222213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_26
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 915
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a69dc95771c0be90800000000000000
+      internalID: -7011891901463947611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_27
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 865
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7ea7f0ce1aeec20800000000000000
+      internalID: 3237703217370032035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_28
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 779
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4609e470743481b00800000000000000
+      internalID: 799462906202591332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_29
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 910
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df77a070c5ed21810800000000000000
+      internalID: 1734693293327546365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_30
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 839
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4032a6caa9349c440800000000000000
+      internalID: 4956567196494603012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_31
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 832
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50275c0c241e5670800000000000000
+      internalID: 8529276923704451167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_32
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 784
+        width: 59
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6f9843fd3733ce0800000000000000
+      internalID: -1426669254449957179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_33
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 780
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07008a1061b3868b0800000000000000
+      internalID: -5158808407449796496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_34
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 806
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d3730c0a39d7b40800000000000000
+      internalID: 5439666243562323337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_35
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 846
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81fa6f8284f340b0800000000000000
+      internalID: -5745479858005544563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_36
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 851
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da82e559f6136560800000000000000
+      internalID: 7305708280668654293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_37
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 901
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b414d12620a1f90800000000000000
+      internalID: -6982265651863663830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_38
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 873
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a5827a76e3850e0800000000000000
+      internalID: -2281004596356162974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_39
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 913
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f73ba4cc371306d0800000000000000
+      internalID: -3025548974897809421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_40
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 787
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d2522dcea39f000800000000000000
+      internalID: 70152058013298013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_41
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 793
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c656e1992fe5860f0800000000000000
+      internalID: -1123543710984936084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_42
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 842
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960f5810ad2b6c8a0800000000000000
+      internalID: -6285139580550778775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_43
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 915
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a8aa6faf8109440800000000000000
+      internalID: 4940476257384696416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_44
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 941
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d99948a9ab49310800000000000000
+      internalID: 1410957756086197626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_45
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 814
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cf4d0017a4940b0800000000000000
+      internalID: -5743978000528638842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_46
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 931
+        width: 35
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6810797500326f250800000000000000
+      internalID: 5978004039757398406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_47
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 854
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcae1a920002f890800000000000000
+      internalID: -7425872824404890372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_48
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 914
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3dc6a9f08f9d2e0800000000000000
+      internalID: -2100375005292604498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_49
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 899
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c92224260ceb560800000000000000
+      internalID: 7331508771654638601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_50
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 904
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0098e1357ed39a3d0800000000000000
+      internalID: -3194954396901406464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_51
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 886
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354fcf8fe9b42eed0800000000000000
+      internalID: -2386261706398698413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_52
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 783
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f9cfa98b27d7520800000000000000
+      internalID: 2701441488691961758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_53
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 881
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ada22b596e49ba00800000000000000
+      internalID: 772735025478282659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_54
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 856
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87d4886b61d3d330800000000000000
+      internalID: 3734558775265515405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_55
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 782
+        width: 66
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7531158a668cc1660800000000000000
+      internalID: 7357976234452652887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_56
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 795
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf50e0d1cb4bd0d30800000000000000
+      internalID: 4399371131045152252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_57
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 927
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14b7bea6d21349b0800000000000000
+      internalID: -5097209639989693413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_58
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 843
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23745de2e64b1640800000000000000
+      internalID: 5051709347484431147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_59
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 948
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d972686670cfb70800000000000000
+      internalID: 8934023897715023215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_60
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 827
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8876b96fcc79f4f0800000000000000
+      internalID: -794466628980541297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_61
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 796
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bd7598d31bca500800000000000000
+      internalID: 408896544039230254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_62
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 822
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38b3f86c46fb7cb0800000000000000
+      internalID: -4865024164404938693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_63
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 862
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e603d6307b0de67b0800000000000000
+      internalID: -5229012632875487122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_64
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 868
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3530b57fd29a4ad20800000000000000
+      internalID: 3288939642775864147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_65
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 917
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ce1a402b8fc5f50800000000000000
+      internalID: 6871640574926122117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_66
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 789
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3292ebd28786f81c0800000000000000
+      internalID: -4499262637347034845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_67
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 889
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638df78116056a770800000000000000
+      internalID: 8621666914600474678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_68
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 929
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae89333628ef0fe50800000000000000
+      internalID: 6841247669939312874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_69
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 961
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca3dda58676dedd0800000000000000
+      internalID: -2455192523948344634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_70
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 858
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545d36f274bab6280800000000000000
+      internalID: -9048950704044780219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_71
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 809
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c026056644a610460800000000000000
+      internalID: 7206157720776368652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_72
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 931
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2501b4dcc4550db00800000000000000
+      internalID: 851274117923147858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_73
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 957
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d455fe4ab50b4cf10800000000000000
+      internalID: 2289148418266715469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_74
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 830
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16eca85399b5a4a00800000000000000
+      internalID: 741505802242281057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_75
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 870
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ce3e68b97d3e830800000000000000
+      internalID: 4099357148820270208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_76
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 793
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a052a5f526d299930800000000000000
+      internalID: 4150398432128410890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_77
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 918
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4ee6187bd64be60800000000000000
+      internalID: 7977121474897962151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_78
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 851
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad1c90e7a0ad0ff0800000000000000
+      internalID: -68221776452379230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_79
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 782
+        width: 89
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ab631502a15f0b0800000000000000
+      internalID: -5695617427636307405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_80
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 902
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c020ac61c339d1300800000000000000
+      internalID: 224497442728051212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_81
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 799
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dc021c5d3a67400800000000000000
+      internalID: 321624561867083010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_82
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 872
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4687cf20ebd7358b0800000000000000
+      internalID: -5164646092616468380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_83
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 898
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a72b0b35bd723f0800000000000000
+      internalID: -925530045908092383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_84
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 937
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fed8b37f0234890800000000000000
+      internalID: -7475094710276722893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_85
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 811
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1ddf9cfe79cac50800000000000000
+      internalID: 6677879403625435624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_86
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 943
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19d47e9aa45b0690800000000000000
+      internalID: -7634915651496912612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_87
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 792
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92491dc141942d50800000000000000
+      internalID: 6711649056488768155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_88
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 859
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa752efb8566fae0800000000000000
+      internalID: -1515912572624864596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_89
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 964
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cacf8001cbebb20800000000000000
+      internalID: 3152163566262201424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_90
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 843
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c00d9fa6e07b0bd0800000000000000
+      internalID: -2662910618568425277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_91
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 813
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358534fe963eebc20800000000000000
+      internalID: 3224264427369093203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_92
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 838
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8b1c8952662a800800000000000000
+      internalID: 622172010193205422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_93
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 933
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21ea4dc210b18cf0800000000000000
+      internalID: -251726509355900629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_94
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 884
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fd710001d204a40800000000000000
+      internalID: 5350325904060440467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_95
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 905
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207aabc4f02b6f660800000000000000
+      internalID: 7419313214921025282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_96
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 784
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde7061a0ff877680800000000000000
+      internalID: -8757372686736261409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_97
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 945
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ee4c201380458f0800000000000000
+      internalID: -552807847666848108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_98
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 927
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488653516c56950d0800000000000000
+      internalID: -3433601339459540860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_99
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 977
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fdd086e409a09b0800000000000000
+      internalID: -5113115760498188431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_100
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 874
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e97da30c1a7bb2f0800000000000000
+      internalID: -956036235146724894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_101
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 825
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0531061b528c500800000000000000
+      internalID: 416624409283088597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_102
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 777
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31de635bba4e4a40800000000000000
+      internalID: 5354299175409209658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_103
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 947
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557eaab84ed741950800000000000000
+      internalID: 6418893789459048277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_104
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 846
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b60236ab810cf970800000000000000
+      internalID: 8789902272020743860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_105
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 886
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26221883c8af5b80800000000000000
+      internalID: -8403812821895076308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_106
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 809
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f835586879522b20800000000000000
+      internalID: 3108145066520426740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_107
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 935
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c99b31fdfb37bd0800000000000000
+      internalID: -2633550392252064716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_108
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 867
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dc8d986e4238cd0800000000000000
+      internalID: -2557159590842544768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_109
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 782
+        width: 95
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da5bdc89f17b0610800000000000000
+      internalID: 1588488610202213078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_110
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 918
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2081a7df57e09c0800000000000000
+      internalID: -3959097290876517726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_111
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 815
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb90882d23234090800000000000000
+      internalID: -8051553031948297269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_112
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 888
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724f0e65cd3ec2930800000000000000
+      internalID: 4119918294627054631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_113
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 787
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eb278bc2aefeeb0800000000000000
+      internalID: -4688271209275408758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_114
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 827
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3050688eb2a027d0800000000000000
+      internalID: -2945175217084805060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_115
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 959
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e14f19212f9c180800000000000000
+      internalID: -9094471810925977997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_116
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 808
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5270e14155e4ef0800000000000000
+      internalID: -122066595000932900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_117
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 996
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473f3d0a55cda1220800000000000000
+      internalID: 2457518807012602740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_118
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 980
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140f06aed8e93b2f0800000000000000
+      internalID: -958247963339984831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_119
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 859
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6910d8560e1892750800000000000000
+      internalID: 6280693956121264534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_120
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 829
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ad858c3430c3520800000000000000
+      internalID: 2683023067664931414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_121
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 944
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b348f5295a288fcf0800000000000000
+      internalID: -218280934290521029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_122
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1002
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54632007c9ed8a920800000000000000
+      internalID: 3001893915117893189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_123
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 900
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d40c5a0601b5e830800000000000000
+      internalID: 4099877675292427475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_124
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 852
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d698cccf4cc587780800000000000000
+      internalID: -8685089880259393171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_125
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 920
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5d4d748ac9f9790800000000000000
+      internalID: -7521120606111869512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_126
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 961
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88da6c0f4cd2a9310800000000000000
+      internalID: 1412491757010464136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_127
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 848
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f22259d8867b0930800000000000000
+      internalID: 4110509415039378164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_128
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 885
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffeb6c4989c22980800000000000000
+      internalID: -8565061949775417349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_129
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 977
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bff5bc1ee9aeea0800000000000000
+      internalID: -5842682873942901863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_130
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 943
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66beabb20fb3874f0800000000000000
+      internalID: -830848228537996442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_131
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 993
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbd9c851a2e0a140800000000000000
+      internalID: 4729028791346256892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_132
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 890
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034164c335cfcd2b0800000000000000
+      internalID: -5558290405658323920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_133
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 841
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab73f90b7fe8cd30800000000000000
+      internalID: 4452071543382703011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_134
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 793
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4561b347e4e9f1db0800000000000000
+      internalID: -4818959016468474284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_135
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 963
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028b0ea7aeb646870800000000000000
+      internalID: 8675177437050484768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_136
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 861
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67517c866d09836d0800000000000000
+      internalID: -3010497100341897866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_137
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 902
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f36efd43e2a3250800000000000000
+      internalID: 5925099064388894592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_138
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 789
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b4229cb80798e50800000000000000
+      internalID: 6812099657051818782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_139
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1015
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80942810483cdfa80800000000000000
+      internalID: -8431367955639285496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_140
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 825
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69981ad4b5439c680800000000000000
+      internalID: -8734392435559265898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_141
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 884
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d45f5e6601034600800000000000000
+      internalID: 451205514800354518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_142
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 934
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a135be0b86dc7a410800000000000000
+      internalID: 1488384051397743386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_143
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 831
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63681332679fe8920800000000000000
+      internalID: 2994605088039863862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_144
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 789
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee13d5dca74542d0800000000000000
+      internalID: -3295148744704319761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_145
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 782
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f112508898e6190800000000000000
+      internalID: -7967279473477214374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_146
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 904
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bf1c85608c51850800000000000000
+      internalID: 6347199179433048958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_147
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 802
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad803c3d7f134290800000000000000
+      internalID: -7907441897991271008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_148
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 843
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e3f274f69bde670800000000000000
+      internalID: 8569709553542708802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_149
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 975
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80f9f1680476a180800000000000000
+      internalID: -9104462017330548593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_150
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 928
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d35a6bc9d9e122c0800000000000000
+      internalID: -4458025034490162221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_151
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 824
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1f69321bab1be00800000000000000
+      internalID: 1058832657377849801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_152
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 995
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f6add920a0b2890800000000000000
+      internalID: -7481875349591396469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_153
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1012
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2786809f08515f0d0800000000000000
+      internalID: -3389779500848355214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_154
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 845
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4e489019727baf0800000000000000
+      internalID: -380792139606072141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_155
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 960
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf929cd1de1ab7e0800000000000000
+      internalID: -1749051618582421542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_156
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1018
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c33f820397c7b20800000000000000
+      internalID: 3133512688495443097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_157
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 784
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313081a085c089fc0800000000000000
+      internalID: -3488024339132447981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_158
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 916
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320b809880e580d50800000000000000
+      internalID: 6703711436092780579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_159
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 868
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b689a0a1b788f2260800000000000000
+      internalID: 7075023601921595499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_160
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 936
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d0febf9ff62d1a0800000000000000
+      internalID: -6786238569029628615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_161
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 832
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3091cfb85d05c1d0800000000000000
+      internalID: -3331241674545196998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_162
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 786
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7396e136e5ca193f0800000000000000
+      internalID: -895745329480177353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_163
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 977
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2d9481a5dfac8a0800000000000000
+      internalID: -6283931766645730643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_164
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 864
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc69fb90f2cbeed0800000000000000
+      internalID: -2383597239097791303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_165
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 901
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5360b75bca12ebdb0800000000000000
+      internalID: -4774341529303316939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_166
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 959
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1258e7747503e0180800000000000000
+      internalID: -9147320641723136735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_167
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 993
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08efc3ca38ed98d0800000000000000
+      internalID: -2837856851082614770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_168
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1010
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f502e63ff5bbf620800000000000000
+      internalID: 2809038900337706489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_169
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 865
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b23e77761aac5770800000000000000
+      internalID: 8600936401841566387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_170
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 857
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7454ecdb2bfd5f5e0800000000000000
+      internalID: -1876347710948358841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_171
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 809
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0476b508876a2a70800000000000000
+      internalID: 8802962255558112266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_172
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 979
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a042739485548e6b0800000000000000
+      internalID: -5266883518722006006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_173
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 877
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fb3149a38644660800000000000000
+      internalID: 7369129491086688061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_174
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 918
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652b3ff709011fd20800000000000000
+      internalID: 3310445413902037590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_175
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 805
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4febf18a0806710800000000000000
+      internalID: 1684487720212034773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_176
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 842
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450346bc6638dad90800000000000000
+      internalID: -7084862161261678508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_177
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1003
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342f8595c16f60f80800000000000000
+      internalID: -8140548674807074237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_178
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 806
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40c76e89df67d300800000000000000
+      internalID: 276812882294325322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_179
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 847
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea0b1e54d1a0ac50800000000000000
+      internalID: 6674512581247044325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_180
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 798
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ce4cb32949d9970800000000000000
+      internalID: 8763323805721750568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_181
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 920
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99d018e48f2e3200800000000000000
+      internalID: 161618884507523482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_182
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 999
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1d163a1ddb6ac70800000000000000
+      internalID: 8982075214923944428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_183
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 819
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d48c3f001f6624f0800000000000000
+      internalID: -853872964574346028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_184
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 791
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6bde402025c7150800000000000000
+      internalID: 5871658182810384056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_185
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 859
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec02190825f69adb0800000000000000
+      internalID: -4780167129342074674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_186
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 782
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf2881c488675170800000000000000
+      internalID: 8167111368651583427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_187
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 992
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0681667fac38d5d90800000000000000
+      internalID: -7107379729163478944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_188
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 944
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5b6aec9758276b0800000000000000
+      internalID: -5300027053257083398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_189
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1011
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e99898168286c40800000000000000
+      internalID: 5505694943844867658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_190
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 788
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bb295aaecbd8f50800000000000000
+      internalID: 6885367121305582462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_191
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 861
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849eead953d4207a0800000000000000
+      internalID: -6412478026748073656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_192
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 940
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fc0d82c33891120800000000000000
+      internalID: 2385081772075437837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_193
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 976
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09dc425825a757f30800000000000000
+      internalID: 4572695491504295312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_194
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 798
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893d9260d3b97f320800000000000000
+      internalID: 2591710796973724568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_195
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 940
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77426afcfea4a5b0800000000000000
+      internalID: -5357965255108311174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_196
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 932
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24b2a972ca18da10800000000000000
+      internalID: 1934325462522311724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_197
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 884
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d2c2465a3b06380800000000000000
+      internalID: -8979980134045176430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_198
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 953
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee3b64d24d399020800000000000000
+      internalID: 2348976037891358446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_199
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 848
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8c3fcaf85c901e0800000000000000
+      internalID: -2231034919512717057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_200
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 802
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81f2c5be3fa35050800000000000000
+      internalID: 5788162629973504397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_201
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 993
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263b88e321491cfc0800000000000000
+      internalID: -3476334631273843870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_202
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 880
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6623aa409c933c410800000000000000
+      internalID: 1496103036746609254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_203
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 1009
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f4c7d3f3a171710800000000000000
+      internalID: 1663827446253506373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_204
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 881
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5fee32f4d908a40800000000000000
+      internalID: 5368463719056471460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_205
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 873
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553d75c6a317c7470800000000000000
+      internalID: 8393708301251498837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_206
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 801
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9fd6f18f318f280800000000000000
+      internalID: -9009429098154559025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_207
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 995
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a4fb92e11b56be0800000000000000
+      internalID: -1484585759041172874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_208
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 789
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e83d2f45237d3e0800000000000000
+      internalID: -2029097766674526675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_209
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 894
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ad33a76c2bb4190800000000000000
+      internalID: -7977085749433214341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_210
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 866
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb225e85f8c15a50800000000000000
+      internalID: 6508203893507369969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_211
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 934
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4727da528c8b0f20800000000000000
+      internalID: 3389957636024117067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_212
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1019
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e5111042d684630800000000000000
+      internalID: 3911496277775441549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_213
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 822
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daba4fef6d5fed450800000000000000
+      internalID: 6115595647764966317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_214
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 1012
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b98c06ee1ac68d0800000000000000
+      internalID: -2851726418834318586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_215
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 814
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dbc22c77a74e6430800000000000000
+      internalID: 3778035922078190550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_216
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 983
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90557e3a62bfc340800000000000000
+      internalID: 4886320290104430748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_217
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 936
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7ad8fc13729bdc0800000000000000
+      internalID: -3622821330353805334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_218
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 782
+        width: 110
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fa779447b598290800000000000000
+      internalID: -7887672717355798747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_219
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 835
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761c5408ae5a9e4e0800000000000000
+      internalID: -1951846536895413913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_220
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 807
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fe94ae4f040b260800000000000000
+      internalID: 7111255232264924964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_221
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 875
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438fe76257e2cf130800000000000000
+      internalID: 3601804882681460788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_222
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 991
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1bbba699e4e9910800000000000000
+      internalID: 1845999318096130556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_223
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1015
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2a9b869b1edfa90800000000000000
+      internalID: -7278413236318657857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_224
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 960
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e05581f199e4bd0800000000000000
+      internalID: -2644007572388639139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_225
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 804
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f340e5e16a2838c40800000000000000
+      internalID: 5513394018817279039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_226
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 924
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e83dae655fbb1d00800000000000000
+      internalID: 944558920514222306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_227
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 877
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10bc471d074cd2270800000000000000
+      internalID: 8227448083105237761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_228
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 776
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5722e8ea8d2691a90800000000000000
+      internalID: -7342729034669874571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_229
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 816
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc95aa2cbc863b80800000000000000
+      internalID: -8415384113897956173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_230
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 956
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73064637ebf0983a0800000000000000
+      internalID: -6662776863063777225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_231
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 948
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334a734c2d640b050800000000000000
+      internalID: 5814224989984367667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_232
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 876
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa12e6acf102e440800000000000000
+      internalID: 4963531923958930170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_233
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 985
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b76adb99ee064230800000000000000
+      internalID: 3622599346771093425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_234
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 969
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dec30a7acca2c8a0800000000000000
+      internalID: -6286272144225349928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_235
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 942
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38fb68097a573c40800000000000000
+      internalID: 5491957746480445500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_236
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 864
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6459db764a63c80800000000000000
+      internalID: -8343300494188001587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_237
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 818
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4453d785a72de51e0800000000000000
+      internalID: -2207095344452520636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_238
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1009
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3788ac9959ccccb20800000000000000
+      internalID: 3156122381782255731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_239
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 897
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eadb7954f943eb70800000000000000
+      internalID: 8927060200200592101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_240
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 889
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12666d801b7a67f0800000000000000
+      internalID: -618546687788031459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_241
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 817
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b866699a7bec0670800000000000000
+      internalID: 8506432707988187321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_242
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1011
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e216186cd66b180800000000000000
+      internalID: -9099965297713926572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_243
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 805
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b906cf8416e7e49e0800000000000000
+      internalID: -1635230658387484517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_244
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 910
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6790d676741044ba0800000000000000
+      internalID: -6105753788618045066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_245
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 882
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff170acb5f055c260800000000000000
+      internalID: 7117183802490778111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_246
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 950
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7188445fc66a15d0800000000000000
+      internalID: -3091045153578122881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_247
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 965
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d9dfd56e6631510800000000000000
+      internalID: 1518670638959402285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_248
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 838
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbee5c466c5449c80800000000000000
+      internalID: -8316945893449929029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_249
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 952
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a428bb06ed464450800000000000000
+      internalID: 6072626797990126760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_250
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 829
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc9a1b008be48430800000000000000
+      internalID: 3784408522072693957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_251
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 851
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c467d09872610c070800000000000000
+      internalID: 8124518086835271244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_252
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 823
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2d97453139a2ae0800000000000000
+      internalID: -1573283408581635368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_253
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 891
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33038910d9f499120800000000000000
+      internalID: 2421053810443563059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_254
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 820
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0430f48909b9d7e80800000000000000
+      internalID: -8179210302902041792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_255
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 893
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adb99b36b1993fe0800000000000000
+      internalID: -1208774813102260830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_256
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 792
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871b81be4d3ea6ff0800000000000000
+      internalID: -41970742889762440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_257
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 832
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875e23b2d7b50d460800000000000000
+      internalID: 7264406792102405496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_258
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 834
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227e9440c4e3caa30800000000000000
+      internalID: 4227822646404441890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_259
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 385
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581cb42e664ff7a20800000000000000
+      internalID: 3062434994355683717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_260
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 348
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb63f81e9b63c4e60800000000000000
+      internalID: 7947787614383191743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_261
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 369
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7605ba851ea17bbb0800000000000000
+      internalID: -4920434512721391513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_262
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 315
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8882edd3a9b127690800000000000000
+      internalID: -7605986471398463352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_263
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 369
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c39c27241481400800000000000000
+      internalID: 295057529242205327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_264
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 320
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdc5cc6f015a3650800000000000000
+      internalID: 6213367762602282421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_265
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 340
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9853248683310e0800000000000000
+      internalID: -2300432964217632305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_266
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 335
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4d9484ced7aba90800000000000000
+      internalID: -7297381792421915401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_267
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 315
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50b8b5c1f12a72e0800000000000000
+      internalID: -2127350551691087778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_268
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 302
+        width: 43
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f78b4de57c6ff10800000000000000
+      internalID: 2303247469556301636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_269
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 317
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f44d9ea6f693f40800000000000000
+      internalID: 5708716507649036053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_270
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 340
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f37b21ccab60d40800000000000000
+      internalID: 5550328976430808929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_271
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 288
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75eb31325fb73c1d0800000000000000
+      internalID: -3331683006538334633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_272
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 291
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4281c4bc492ad08d0800000000000000
+      internalID: -2878465826870257628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_273
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 286
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a6da92e6bfea5f0800000000000000
+      internalID: -743380437905348026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_274
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 275
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7ab370cacf6bbc0800000000000000
+      internalID: -3767546222462916631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_275
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 271
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe8a4a87602f0fc0800000000000000
+      internalID: -3526564354133946639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_276
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 275
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605fbbf8d24db59f0800000000000000
+      internalID: -478555643234749178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_277
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 271
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38542b2a4485e100800000000000000
+      internalID: 136660817790916668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_278
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 255
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9dffed7abf30750800000000000000
+      internalID: 6270131804649281955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_279
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 255
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6951b96a7a6c2f220800000000000000
+      internalID: 2518293565010548118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_280
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 242
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e095b168369d21b0800000000000000
+      internalID: -5679718386142703389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_281
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 242
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffe4744b86ca8940800000000000000
+      internalID: 5299266213006077942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_282
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 222
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051ddf0c42ba40c00800000000000000
+      internalID: 866005202707009872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_283
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 222
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9460233d3e674a970800000000000000
+      internalID: 8765261495642752585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_284
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 203
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8734333b6415e1580800000000000000
+      internalID: -8854550453267774600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_285
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 203
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0429c70176ad560800000000000000
+      internalID: 7339291863260741872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_286
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 183
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770ec4cf59eeebf10800000000000000
+      internalID: 2287527988701225079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_287
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 183
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927ffc420e519ae80800000000000000
+      internalID: -8166972396825217239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_288
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 170
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc97a8e8bbd08f180800000000000000
+      internalID: -9081493549391119925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_289
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 170
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d2b92ead6ab9760800000000000000
+      internalID: 7465744266331631002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_290
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 150
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10353e9484d4b79a0800000000000000
+      internalID: -6234304286291700991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_291
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 153
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfe5fef264742ae0800000000000000
+      internalID: -1575006001139683372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_292
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 150
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d672a58cd0e19d0800000000000000
+      internalID: -2801786764020716143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_293
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 153
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c3477730ccaf150800000000000000
+      internalID: 5907258176510901348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_294
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 133
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8103e93278b4a61f0800000000000000
+      internalID: -1050944519247351784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_295
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 133
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a4b38941cd2b510800000000000000
+      internalID: 1563554001662462565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_296
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 110
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafcceebbd00d2840800000000000000
+      internalID: 5200814088483819434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_297
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 104
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb9b4367a24c5cb0800000000000000
+      internalID: -4873947410028848196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_298
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 110
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393b8c0f040717cc0800000000000000
+      internalID: -3715064793384045677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_299
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 104
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e460480be3285f70800000000000000
+      internalID: 9176123733130110179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_300
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 84
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15b0b27c98f9d050800000000000000
+      internalID: 5825960943803217181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_301
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 84
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30f78df5749d9f70800000000000000
+      internalID: 9195669248646049855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_302
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 55
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d60910434457d60800000000000000
+      internalID: 7887285312564522257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_303
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 55
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc541784c8a3f15b0800000000000000
+      internalID: -5395529454381349428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_304
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 47
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51c119092dbf0c20800000000000000
+      internalID: 3174964246262956379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_305
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 47
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bf535a36a202650800000000000000
+      internalID: 6206006893978450732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tube33_306
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 47
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52383e14131f68f80800000000000000
+      internalID: -8104525285545508059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tube33_0: -2596495797433636916
+      tube33_1: 2135521254079886980
+      tube33_10: -3662851630429962051
+      tube33_100: -956036235146724894
+      tube33_101: 416624409283088597
+      tube33_102: 5354299175409209658
+      tube33_103: 6418893789459048277
+      tube33_104: 8789902272020743860
+      tube33_105: -8403812821895076308
+      tube33_106: 3108145066520426740
+      tube33_107: -2633550392252064716
+      tube33_108: -2557159590842544768
+      tube33_109: 1588488610202213078
+      tube33_11: -3909347924055067283
+      tube33_110: -3959097290876517726
+      tube33_111: -8051553031948297269
+      tube33_112: 4119918294627054631
+      tube33_113: -4688271209275408758
+      tube33_114: -2945175217084805060
+      tube33_115: -9094471810925977997
+      tube33_116: -122066595000932900
+      tube33_117: 2457518807012602740
+      tube33_118: -958247963339984831
+      tube33_119: 6280693956121264534
+      tube33_12: 3427938459018719944
+      tube33_120: 2683023067664931414
+      tube33_121: -218280934290521029
+      tube33_122: 3001893915117893189
+      tube33_123: 4099877675292427475
+      tube33_124: -8685089880259393171
+      tube33_125: -7521120606111869512
+      tube33_126: 1412491757010464136
+      tube33_127: 4110509415039378164
+      tube33_128: -8565061949775417349
+      tube33_129: -5842682873942901863
+      tube33_13: 3622405867196927137
+      tube33_130: -830848228537996442
+      tube33_131: 4729028791346256892
+      tube33_132: -5558290405658323920
+      tube33_133: 4452071543382703011
+      tube33_134: -4818959016468474284
+      tube33_135: 8675177437050484768
+      tube33_136: -3010497100341897866
+      tube33_137: 5925099064388894592
+      tube33_138: 6812099657051818782
+      tube33_139: -8431367955639285496
+      tube33_14: -2074004595641249686
+      tube33_140: -8734392435559265898
+      tube33_141: 451205514800354518
+      tube33_142: 1488384051397743386
+      tube33_143: 2994605088039863862
+      tube33_144: -3295148744704319761
+      tube33_145: -7967279473477214374
+      tube33_146: 6347199179433048958
+      tube33_147: -7907441897991271008
+      tube33_148: 8569709553542708802
+      tube33_149: -9104462017330548593
+      tube33_15: -5505377052544087844
+      tube33_150: -4458025034490162221
+      tube33_151: 1058832657377849801
+      tube33_152: -7481875349591396469
+      tube33_153: -3389779500848355214
+      tube33_154: -380792139606072141
+      tube33_155: -1749051618582421542
+      tube33_156: 3133512688495443097
+      tube33_157: -3488024339132447981
+      tube33_158: 6703711436092780579
+      tube33_159: 7075023601921595499
+      tube33_16: -5623424428511075917
+      tube33_160: -6786238569029628615
+      tube33_161: -3331241674545196998
+      tube33_162: -895745329480177353
+      tube33_163: -6283931766645730643
+      tube33_164: -2383597239097791303
+      tube33_165: -4774341529303316939
+      tube33_166: -9147320641723136735
+      tube33_167: -2837856851082614770
+      tube33_168: 2809038900337706489
+      tube33_169: 8600936401841566387
+      tube33_17: 4020708890353660711
+      tube33_170: -1876347710948358841
+      tube33_171: 8802962255558112266
+      tube33_172: -5266883518722006006
+      tube33_173: 7369129491086688061
+      tube33_174: 3310445413902037590
+      tube33_175: 1684487720212034773
+      tube33_176: -7084862161261678508
+      tube33_177: -8140548674807074237
+      tube33_178: 276812882294325322
+      tube33_179: 6674512581247044325
+      tube33_18: -4425875852901886311
+      tube33_180: 8763323805721750568
+      tube33_181: 161618884507523482
+      tube33_182: 8982075214923944428
+      tube33_183: -853872964574346028
+      tube33_184: 5871658182810384056
+      tube33_185: -4780167129342074674
+      tube33_186: 8167111368651583427
+      tube33_187: -7107379729163478944
+      tube33_188: -5300027053257083398
+      tube33_189: 5505694943844867658
+      tube33_19: -2019695141381468320
+      tube33_190: 6885367121305582462
+      tube33_191: -6412478026748073656
+      tube33_192: 2385081772075437837
+      tube33_193: 4572695491504295312
+      tube33_194: 2591710796973724568
+      tube33_195: -5357965255108311174
+      tube33_196: 1934325462522311724
+      tube33_197: -8979980134045176430
+      tube33_198: 2348976037891358446
+      tube33_199: -2231034919512717057
+      tube33_2: -8926258120487275568
+      tube33_20: 6324233624588542408
+      tube33_200: 5788162629973504397
+      tube33_201: -3476334631273843870
+      tube33_202: 1496103036746609254
+      tube33_203: 1663827446253506373
+      tube33_204: 5368463719056471460
+      tube33_205: 8393708301251498837
+      tube33_206: -9009429098154559025
+      tube33_207: -1484585759041172874
+      tube33_208: -2029097766674526675
+      tube33_209: -7977085749433214341
+      tube33_21: 8249107259019107631
+      tube33_210: 6508203893507369969
+      tube33_211: 3389957636024117067
+      tube33_212: 3911496277775441549
+      tube33_213: 6115595647764966317
+      tube33_214: -2851726418834318586
+      tube33_215: 3778035922078190550
+      tube33_216: 4886320290104430748
+      tube33_217: -3622821330353805334
+      tube33_218: -7887672717355798747
+      tube33_219: -1951846536895413913
+      tube33_22: 6258432853987843289
+      tube33_220: 7111255232264924964
+      tube33_221: 3601804882681460788
+      tube33_222: 1845999318096130556
+      tube33_223: -7278413236318657857
+      tube33_224: -2644007572388639139
+      tube33_225: 5513394018817279039
+      tube33_226: 944558920514222306
+      tube33_227: 8227448083105237761
+      tube33_228: -7342729034669874571
+      tube33_229: -8415384113897956173
+      tube33_23: 5865053074459617008
+      tube33_230: -6662776863063777225
+      tube33_231: 5814224989984367667
+      tube33_232: 4963531923958930170
+      tube33_233: 3622599346771093425
+      tube33_234: -6286272144225349928
+      tube33_235: 5491957746480445500
+      tube33_236: -8343300494188001587
+      tube33_237: -2207095344452520636
+      tube33_238: 3156122381782255731
+      tube33_239: 8927060200200592101
+      tube33_24: 2455248616174631617
+      tube33_240: -618546687788031459
+      tube33_241: 8506432707988187321
+      tube33_242: -9099965297713926572
+      tube33_243: -1635230658387484517
+      tube33_244: -6105753788618045066
+      tube33_245: 7117183802490778111
+      tube33_246: -3091045153578122881
+      tube33_247: 1518670638959402285
+      tube33_248: -8316945893449929029
+      tube33_249: 6072626797990126760
+      tube33_25: -6526782733175222213
+      tube33_250: 3784408522072693957
+      tube33_251: 8124518086835271244
+      tube33_252: -1573283408581635368
+      tube33_253: 2421053810443563059
+      tube33_254: -8179210302902041792
+      tube33_255: -1208774813102260830
+      tube33_256: -41970742889762440
+      tube33_257: 7264406792102405496
+      tube33_258: 4227822646404441890
+      tube33_259: 3062434994355683717
+      tube33_26: -7011891901463947611
+      tube33_260: 7947787614383191743
+      tube33_261: -4920434512721391513
+      tube33_262: -7605986471398463352
+      tube33_263: 295057529242205327
+      tube33_264: 6213367762602282421
+      tube33_265: -2300432964217632305
+      tube33_266: -7297381792421915401
+      tube33_267: -2127350551691087778
+      tube33_268: 2303247469556301636
+      tube33_269: 5708716507649036053
+      tube33_27: 3237703217370032035
+      tube33_270: 5550328976430808929
+      tube33_271: -3331683006538334633
+      tube33_272: -2878465826870257628
+      tube33_273: -743380437905348026
+      tube33_274: -3767546222462916631
+      tube33_275: -3526564354133946639
+      tube33_276: -478555643234749178
+      tube33_277: 136660817790916668
+      tube33_278: 6270131804649281955
+      tube33_279: 2518293565010548118
+      tube33_28: 799462906202591332
+      tube33_280: -5679718386142703389
+      tube33_281: 5299266213006077942
+      tube33_282: 866005202707009872
+      tube33_283: 8765261495642752585
+      tube33_284: -8854550453267774600
+      tube33_285: 7339291863260741872
+      tube33_286: 2287527988701225079
+      tube33_287: -8166972396825217239
+      tube33_288: -9081493549391119925
+      tube33_289: 7465744266331631002
+      tube33_29: 1734693293327546365
+      tube33_290: -6234304286291700991
+      tube33_291: -1575006001139683372
+      tube33_292: -2801786764020716143
+      tube33_293: 5907258176510901348
+      tube33_294: -1050944519247351784
+      tube33_295: 1563554001662462565
+      tube33_296: 5200814088483819434
+      tube33_297: -4873947410028848196
+      tube33_298: -3715064793384045677
+      tube33_299: 9176123733130110179
+      tube33_3: -2515880103822183794
+      tube33_30: 4956567196494603012
+      tube33_300: 5825960943803217181
+      tube33_301: 9195669248646049855
+      tube33_302: 7887285312564522257
+      tube33_303: -5395529454381349428
+      tube33_304: 3174964246262956379
+      tube33_305: 6206006893978450732
+      tube33_306: -8104525285545508059
+      tube33_31: 8529276923704451167
+      tube33_32: -1426669254449957179
+      tube33_33: -5158808407449796496
+      tube33_34: 5439666243562323337
+      tube33_35: -5745479858005544563
+      tube33_36: 7305708280668654293
+      tube33_37: -6982265651863663830
+      tube33_38: -2281004596356162974
+      tube33_39: -3025548974897809421
+      tube33_4: -3651106515525373603
+      tube33_40: 70152058013298013
+      tube33_41: -1123543710984936084
+      tube33_42: -6285139580550778775
+      tube33_43: 4940476257384696416
+      tube33_44: 1410957756086197626
+      tube33_45: -5743978000528638842
+      tube33_46: 5978004039757398406
+      tube33_47: -7425872824404890372
+      tube33_48: -2100375005292604498
+      tube33_49: 7331508771654638601
+      tube33_5: 5479654455249541012
+      tube33_50: -3194954396901406464
+      tube33_51: -2386261706398698413
+      tube33_52: 2701441488691961758
+      tube33_53: 772735025478282659
+      tube33_54: 3734558775265515405
+      tube33_55: 7357976234452652887
+      tube33_56: 4399371131045152252
+      tube33_57: -5097209639989693413
+      tube33_58: 5051709347484431147
+      tube33_59: 8934023897715023215
+      tube33_6: -4481833260007610594
+      tube33_60: -794466628980541297
+      tube33_61: 408896544039230254
+      tube33_62: -4865024164404938693
+      tube33_63: -5229012632875487122
+      tube33_64: 3288939642775864147
+      tube33_65: 6871640574926122117
+      tube33_66: -4499262637347034845
+      tube33_67: 8621666914600474678
+      tube33_68: 6841247669939312874
+      tube33_69: -2455192523948344634
+      tube33_7: 3253426050833233510
+      tube33_70: -9048950704044780219
+      tube33_71: 7206157720776368652
+      tube33_72: 851274117923147858
+      tube33_73: 2289148418266715469
+      tube33_74: 741505802242281057
+      tube33_75: 4099357148820270208
+      tube33_76: 4150398432128410890
+      tube33_77: 7977121474897962151
+      tube33_78: -68221776452379230
+      tube33_79: -5695617427636307405
+      tube33_8: 2075628124126170992
+      tube33_80: 224497442728051212
+      tube33_81: 321624561867083010
+      tube33_82: -5164646092616468380
+      tube33_83: -925530045908092383
+      tube33_84: -7475094710276722893
+      tube33_85: 6677879403625435624
+      tube33_86: -7634915651496912612
+      tube33_87: 6711649056488768155
+      tube33_88: -1515912572624864596
+      tube33_89: 3152163566262201424
+      tube33_9: 5915140051873386029
+      tube33_90: -2662910618568425277
+      tube33_91: 3224264427369093203
+      tube33_92: 622172010193205422
+      tube33_93: -251726509355900629
+      tube33_94: 5350325904060440467
+      tube33_95: 7419313214921025282
+      tube33_96: -8757372686736261409
+      tube33_97: -552807847666848108
+      tube33_98: -3433601339459540860
+      tube33_99: -5113115760498188431
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
